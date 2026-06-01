@@ -1,1 +1,1 @@
-Found me pal! 
+Found me pal! I like learning computers&mdash;and everything basically.
